@@ -22,3 +22,7 @@ Ageora provides a simple and user-friendly way to calculate age and explore usef
 ---
 
 **Website:** https://ageora318.vercel.app/
+
+## Project Preview
+
+![Ageora Homepage](1.png)
